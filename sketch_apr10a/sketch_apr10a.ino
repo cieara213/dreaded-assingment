@@ -11,24 +11,24 @@ void setup() {
   // Start with all pins HIGH (which means the LED is OFF for Common Anode)
   digitalWrite(redPin, HIGH);
   digitalWrite(greenPin, HIGH);
-  digitalWrite(bluePin, HIGH);
+  digitalWrite(bluePin,HIGH);
 }
 
 void loop() {
   // 1. Red ON (Pulling pin LOW turns it on)
-  digitalWrite(redPin, LOW);
-  digitalWrite(greenPin, LOW);
+  digitalWrite(redPin,LOW);
+  digitalWrite(greenPin, HIGH);
   digitalWrite(bluePin, HIGH);
   delay(1000);
 
   // 2. Green ON
   digitalWrite(redPin, HIGH);
   digitalWrite(greenPin, LOW);
-  digitalWrite(bluePin, LOW);
+  digitalWrite(bluePin, HIGH);
   delay(1000);
 
   // 3. Blue ON
-  digitalWrite(redPin, LOW);
+  digitalWrite(redPin, HIGH);
   digitalWrite(greenPin, HIGH);
   digitalWrite(bluePin, LOW);
   delay(1000);
